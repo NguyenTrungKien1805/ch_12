@@ -8,7 +8,7 @@
 <body>
     
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
-<c:if test="${sqlStatement == null}">
+<c:if test="${empty sqlStatement}">
     <c:set var="sqlStatement" value="select * from users" />
 </c:if>
     

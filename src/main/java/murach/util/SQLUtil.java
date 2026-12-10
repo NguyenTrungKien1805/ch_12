@@ -1,4 +1,4 @@
-package murach.sql;
+package murach.util;
 
 import java.sql.*;
 
@@ -12,7 +12,7 @@ public class SQLUtil
         int columnCount = metaData.getColumnCount();
 
         htmlTable.append("<table>");
-        
+
         // add header row
         htmlTable.append("<tr>");
         for (int i = 1; i <= columnCount; i++) {
@@ -21,7 +21,7 @@ public class SQLUtil
             htmlTable.append("</th>");
         }
         htmlTable.append("</tr>");
-        
+
         // add all other rows
         while (results.next())
         {
@@ -33,8 +33,8 @@ public class SQLUtil
             }
             htmlTable.append("</tr>");
         }
-        
+
         htmlTable.append("</table>");
         return htmlTable.toString();
-    }    
+    }
 }

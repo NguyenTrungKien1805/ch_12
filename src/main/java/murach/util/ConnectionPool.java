@@ -1,4 +1,4 @@
-package murach.sql;
+package murach.util;
 
 import java.sql.*;
 import javax.sql.DataSource;
